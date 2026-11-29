@@ -1,0 +1,13 @@
+{
+  "strictness": "strict",
+  "stack": [
+    "typescript",
+    "swift",
+    "kotlin",
+    "flutter",
+    "react-native",
+    "unity",
+    "other"
+  ],
+  "ux": "auto"
+}
