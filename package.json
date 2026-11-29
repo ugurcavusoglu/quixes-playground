@@ -1,0 +1,14 @@
+{
+  "name": "quixes-playground",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A small bill-splitting library for trying Quixes end to end.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "license": "MIT"
+}
